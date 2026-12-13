@@ -1,0 +1,5 @@
+node_modules/
+.env
+database/voltcraft.db
+database/voltcraft.db-shm
+database/voltcraft.db-wal
